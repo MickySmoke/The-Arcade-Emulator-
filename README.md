@@ -12,7 +12,7 @@ We will prioritise real arcade cabinets, JVS I/O boards, controls, steering syst
 
 No game distribution:
 We will not distribute copyrighted commercial game ROMs, BIOS files or proprietary software of any kind.
-The Arcade Emulater provides emulation technology only - users must legally obtain their own game files.
+The Arcade Emulator provides emulation technology only - users must legally obtain their own game files.
 
 Community preservation:
 Research, compatibility findings and documentation will be shared openly wherever legally possible.
